@@ -29,6 +29,7 @@ You can try it out on the
 | AVIF                   | **yes** | no      | **yes** | **yes** | ???     | ???           | **some**&ast;&ast; | **yes**   | no            |
 | WebP                   | **yes** | no      | **yes** | **yes** | ???     | ???           | **some**&ast;&ast; | **yes**   | **yes**       |
 | GIF                    | N/A     | N/A     | N/A     | N/A     | N/A     | N/A           | N/A                | N/A       | **yes**       |
+| XMP                    | N/A     | N/A     | **yes** | N/A     | N/A     | N/A           | N/A                | N/A       | N/A           |
 
 - `MakerNote` = Manufacturers' proprietary MakerNote tags.
 - `Image details` = image width, height, etc. read from image header.

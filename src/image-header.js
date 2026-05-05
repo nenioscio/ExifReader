@@ -11,6 +11,7 @@ import Avif from './image-header-avif.js';
 import Jxl from './image-header-jxl.js';
 import Webp from './image-header-webp.js';
 import Gif from './image-header-gif.js';
+import Xmp from './image-header-xmp.js';
 import Xml from './xml.js';
 import {objectAssign} from './utils.js';
 
@@ -53,6 +54,10 @@ function parseAppMarkers(dataView, async) {
 
     if (Constants.USE_XMP && Xml.isXMLFile(dataView)) {
         return addFileType(Xml.findOffsets(dataView), 'xml', 'XML');
+    }
+
+    if (Constants.USE_XMP && Xmp.isXmpFile(dataView)) {
+        return addFileType(Xmp.findXmpOffsets(dataView), 'xmp', 'XMP');
     }
 
     throw new Error('Invalid image format');
